@@ -1,0 +1,23 @@
+<svg width="52" height="40" viewBox="0 0 52 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g filter="url(#filter0_d_10361_21550)">
+<rect x="2" y="1" width="48" height="36" rx="8" fill="#7F56D9"/>
+<rect x="2.5" y="1.5" width="47" height="35" rx="7.5" stroke="#7F56D9"/>
+<g clip-path="url(#clip0_10361_21550)">
+<path d="M34.3327 10.666L25.166 19.8327M34.3327 10.666L28.4993 27.3327L25.166 19.8327M34.3327 10.666L17.666 16.4993L25.166 19.8327" stroke="white" stroke-width="1.67" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g>
+<defs>
+<filter id="filter0_d_10361_21550" x="0" y="0" width="52" height="40" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="1"/>
+<feGaussianBlur stdDeviation="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.0627451 0 0 0 0 0.0941176 0 0 0 0 0.156863 0 0 0 0.05 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_10361_21550"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_10361_21550" result="shape"/>
+</filter>
+<clipPath id="clip0_10361_21550">
+<rect width="20" height="20" fill="white" transform="translate(16 9)"/>
+</clipPath>
+</defs>
+</svg>

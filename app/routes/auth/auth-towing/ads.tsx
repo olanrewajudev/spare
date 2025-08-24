@@ -1,0 +1,54 @@
+import React, { Suspense } from 'react'
+import { Link, useSearchParams } from 'react-router'
+import AdsCampaign from '~/components/ads/AdsCampaign'
+import AdsEditForm from '~/components/ads/AdsEditForm'
+import PriorityForm from '~/components/ads/PriorityForm'
+import PriorityListings from '~/components/ads/PriorityListings'
+import MechServiceSetting from '~/components/mechanic/MechServiceSetting'
+
+
+export default function AdsPageComponent () {
+    
+    const [searchParams,] = useSearchParams()
+    const tag = searchParams.get('tag')
+    const campaign = searchParams.get('campaign')
+    const priority_listing = searchParams.get('priority_listing')
+    const links = ['Ads_campaign','Priority_listing', 'services']
+
+
+    return (
+        <div className='w-full py-10'>
+            <div className="w-11/12 lg:w-10/12 mx-auto ">
+                <div className="font-bold text-[1.3rem]">Ad listing</div>
+                <div className="mt-5 w-11/12 mx-auto">
+
+                    <div className="flex items-center gap-4" >
+                        {links.map((item, index) => (
+                            <div className="" key={index}>
+                                <Link to={`?tag=${item}`} className={`${(!tag || tag === item) && ' bg-gray-200 rounded-md'} px-4 py-1.5 text-sm lg:text-base`}>{item}</Link>
+                            </div>
+                        ))}
+                    </div>
+
+                </div>
+                <div className="h-0.5 my-5 w-full bg-gray-200"></div>
+                {!campaign && (tag === links[0]) && <>
+                    <AdsCampaign params={tag} businessTag='towing' />
+                </>}
+                {campaign && (tag === links[0]) && <>
+                    <AdsEditForm params={tag} businessTag="towing" />
+                </>}
+                {!priority_listing && tag === links[1] && <>
+                    <PriorityListings params={tag} businessTag="towing" />
+                </>}
+                {priority_listing && tag === links[1] && <>
+                    <PriorityForm params={tag} businessTag="towing" />
+                </>}
+                {tag === links[2] && <>
+                    <MechServiceSetting businessTag="towing" />
+                </>}
+
+            </div>
+        </div>
+    )
+}
