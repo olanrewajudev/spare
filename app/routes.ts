@@ -36,7 +36,6 @@ export default [
             route("signup/verify-email", "routes/general/Forms/signup/signup-verify-email.tsx"),
             route("signup/:name/:label", "routes/general/Forms/signup/signup-main.tsx"),
         ]),
-// ...existing code...
         ...prefix("mechanics", [
             route("", "routes/general/mechanics/mechanics.tsx"),
             route("/:slug", "routes/general/mechanics/single-mechanic.tsx"),
