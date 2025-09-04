@@ -17,15 +17,26 @@ export default [
         route("features", "routes/general/features.tsx"),
         route("tutorials", "routes/general/tutorials.tsx"),
         route("services", "routes/general/services.tsx"),
+        // layout("layouts/form-layout.tsx", [
+        //     route("login", "routes/general/forms/login.tsx"),
+        //     route("reset-password", "routes/general/forms/reset-password.tsx"),
+        //     route("forgot-password", "routes/general/forms/forgot-password.tsx"),
+        //     route("admin/login", "routes/general/forms/admin-login.tsx"),
+        //     route("signup", "routes/general/forms/signup/signup.tsx"),
+        //     route("signup/verify-email", "routes/general/forms/signup/signup-verify-email.tsx"),
+        //     route("signup/:name/:label", "routes/general/forms/signup/signup-main.tsx"),
+        // ]),
+        // ...existing code...
         layout("layouts/form-layout.tsx", [
-            route("login", "routes/general/forms/login.tsx"),
-            route("reset-password", "routes/general/forms/reset-password.tsx"),
-            route("forgot-password", "routes/general/forms/forgot-password.tsx"),
-            route("admin/login", "routes/general/forms/admin-login.tsx"),
-            route("signup", "routes/general/forms/signup/signup.tsx"),
-            route("signup/verify-email", "routes/general/forms/signup/signup-verify-email.tsx"),
-            route("signup/:name/:label", "routes/general/forms/signup/signup-main.tsx"),
+            route("login", "routes/general/Forms/login.tsx"),
+            route("reset-password", "routes/general/Forms/reset-password.tsx"),
+            route("forgot-password", "routes/general/Forms/forgot-password.tsx"),
+            route("admin/login", "routes/general/Forms/admin-login.tsx"),
+            route("signup", "routes/general/Forms/signup/signup.tsx"),
+            route("signup/verify-email", "routes/general/Forms/signup/signup-verify-email.tsx"),
+            route("signup/:name/:label", "routes/general/Forms/signup/signup-main.tsx"),
         ]),
+// ...existing code...
         ...prefix("mechanics", [
             route("", "routes/general/mechanics/mechanics.tsx"),
             route("/:slug", "routes/general/mechanics/single-mechanic.tsx"),
